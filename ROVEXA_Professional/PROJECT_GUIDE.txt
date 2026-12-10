@@ -1,0 +1,18 @@
+ROVEXA — QUICK START
+1. Extract the ZIP and open this folder in VS Code.
+2. Open a terminal in the folder containing app.py and requirements.txt.
+3. py -m venv .venv
+4. .venv\Scripts\activate
+5. py -m pip install -r requirements.txt
+6. py app.py
+7. Visit http://127.0.0.1:5000
+
+Administrator demo:
+Email: admin@rovexa.local
+Password: Admin@123
+
+Citizen: create an account using Citizen Portal > Create account.
+
+The application creates rovexa.db automatically. SQLite is used for easy local
+demonstration. Reports are managed within this prototype, not submitted to a
+government department.
